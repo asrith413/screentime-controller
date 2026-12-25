@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Screentime</string>
+    <string name="service_description">Sees which app is on screen so it can count your time and opens, ask before opening, and block apps that reach their limit. If you limit a website, it reads the address bar of your browser. If you block short videos, it checks whether Reels, Shorts or similar is open. It keeps no list of what you look at, and nothing leaves your phone.</string>
+    <string name="quiet_name">Screentime quiet focus</string>
+    <string name="widget_name">Screen time today</string>
+    <string name="widget_description">Today\'s screen time and what is left, with a wave that rises as you use your phone.</string>
+</resources>
